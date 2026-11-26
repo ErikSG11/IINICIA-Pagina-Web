@@ -1,0 +1,13 @@
+# Dependencias y temporales
+node_modules/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Entornos y secretos de prueba local
+.env.local
+.vscode/
+.idea/
